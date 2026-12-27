@@ -22,7 +22,7 @@ LLM이 틀리는 지점을 도구와 규칙으로 막는 신입 AI 엔지니어�
 | 분류 | 기술 | 쓴 곳 |
 |---|---|---|
 | Language | Python | 전 프로젝트 |
-| LLM·Agent | OpenAI API, Ollama, LangChain, RAGAS | RFP 답변 생성·로컬 모델 비교·프롬프트 평가(팀 평가 체계) |
+| LLM·Agent | OpenAI API, Ollama, LangChain | RFP 답변 생성·로컬 모델 비교 |
 | AI·딥러닝 | PyTorch, Hugging Face Transformers | 부트캠프 미션 (파인튜닝, 모델 변환) |
 | 서빙·배포 | FastAPI, Streamlit, Docker | 이커머스 생성 워커·테스트 UI 첫 화면(FastAPI·Streamlit), 개인 재구현(FastAPI), 부트캠프 미션(Docker) |
 | Embedded·IoT | Arduino, Raspberry Pi, Flask | 졸업작품 |
